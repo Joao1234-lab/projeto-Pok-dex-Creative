@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f4f8;
+    color: #222;
+}
+
+.header {
+    background: #e63946;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.search-area {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.search-area input,
+.search-area select {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+}
+
+.search-area input {
+    flex: 1;
+}
+
+.search-area select {
+    min-width: 180px;
+}
+
+.pokemon-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.pokemon-card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-5px);
+}
+
+.pokemon-card img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.pokemon-card h2 {
+    text-transform: capitalize;
+    margin: 10px 0;
+}
+
+.pokemon-number {
+    color: #888;
+    font-size: 13px;
+}
+
+.types {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.type {
+    background: #e63946;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    text-transform: capitalize;
+}
+
+#loadMore {
+    display: block;
+    margin: 35px auto;
+    padding: 14px 25px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#loadMore:hover {
+    background: #c92835;
+}
+
+#loadMore:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#message {
+    text-align: center;
+    margin: 20px 0;
+    color: #666;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #222;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .search-area {
+        flex-direction: column;
+    }
+
+    .search-area select {
+        width: 100%;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+}
